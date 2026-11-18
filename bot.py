@@ -10,10 +10,10 @@ from cc import cc
 from network import attach_network_debugging, game_data
 
 # Configuration
-GAME_PIN = "9173894"
+GAME_PIN = "176563"
 
 HEADLESS = True  # set false to see browser tabs (mostly for debugging)
-BROWSER_TYPE = "chromium"  # "chromium" (recommended), "firefox", "webkit"
+BROWSER_TYPE = "webkit"  # "chromium" (recommended), "firefox", "webkit"
 KAHOOT_URL = f"https://kahoot.it/?pin={GAME_PIN}"
 
 # Reaction keys: z x c v b n mapped to the 6 reaction types
